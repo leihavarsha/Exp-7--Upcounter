@@ -20,10 +20,13 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+<img width="1072" height="127" alt="Screenshot 2026-12-07 160940" src="https://github.com/user-attachments/assets/d9f788cb-4319-4da5-ac7c-5a7d642c07a0" />
 
 
 ## Testbench Program
+<img width="1111" height="705" alt="Screenshot 2026-12-04 111529" src="https://github.com/user-attachments/assets/947152e7-4470-4ab2-a28b-29c6ab397c3a" />
 
+<img width="817" height="547" alt="Screenshot 2026-12-04 111544" src="https://github.com/user-attachments/assets/0f3ed456-5031-4f5f-abd6-0bf8262e1929" />
 
 
 
@@ -89,6 +92,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1048" height="577" alt="Screenshot 2026-12-04 111652" src="https://github.com/user-attachments/assets/3c8db032-0870-4e2f-bc13-58e61f39a611" />
 
 
 ## Viva-Voce Questions
